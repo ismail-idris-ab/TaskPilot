@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+*.log
+*.tsbuildinfo
+vite.config.*.timestamp-*
+vite.config.*.mjs
+.DS_Store
+Thumbs.db
